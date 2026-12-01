@@ -219,11 +219,83 @@
               <span class="projects__title" lang="en">The recent projects I&rsquo;m doing</span>
               <span class="projects__title" lang="zh-Hant">最近在做的事</span>
             </span>
-            <span class="projects__count" data-i18n="projects.count">3 items</span>
+            <span class="projects__count" data-i18n="projects.count">4 items</span>
             <span class="projects__toggle" aria-hidden="true"></span>
           </summary>
 
           <div class="projects__grid" id="projects-grid">
+
+            <article class="project" id="p-guess-the-song">
+              <button class="project__open" type="button">
+                <span class="project__thumb"><video class="project__loop" src="images/projects/guess-the-song/thumb-loop.mp4" poster="images/projects/guess-the-song/thumb-cover.jpg" width="960" height="540" muted loop playsinline preload="none" aria-hidden="true"></video></span>
+                <span class="project__verb" lang="en">I built</span>
+                <span class="project__verb" lang="zh-Hant">我做了</span>
+                <span class="project__name" lang="en"><em>I built:</em> Guess the Song, a two-screen music quiz that lets anyone with Spotify host a guessing party</span>
+                <span class="project__name" lang="zh-Hant"><em>我做了：</em>猜歌大賽，只要有 Spotify 帳號就能輕鬆主持猜歌派對的雙螢幕猜歌遊戲</span>
+                <span class="project__line" lang="en">The host runs it from a laptop, the TV shows only the game: intros, random clips, and a fill-in-the-lyric bonus.</span>
+                <span class="project__line" lang="zh-Hant">主持人用筆電控場，電視只放題目：聽前奏、隨機片段，還有依字數挖空的接歌詞 Bonus。</span>
+                <span class="project__meta"><span class="project__year">2026</span><span class="project__cue" data-i18n="cue.open">Open &#8599;</span></span>
+              </button>
+
+              <div class="project__detail" hidden>
+                <header class="pd__head">
+                  <span class="project__verb" lang="en">I built</span>
+                  <span class="project__verb" lang="zh-Hant">我做了</span>
+                  <h2 class="pd__title" lang="en"><em>I built:</em> Guess the Song, a two-screen music quiz that lets anyone with Spotify host a guessing party</h2>
+                  <h2 class="pd__title" lang="zh-Hant"><em>我做了：</em>猜歌大賽，只要有 Spotify 帳號就能輕鬆主持猜歌派對的雙螢幕猜歌遊戲</h2>
+                  <p class="pd__meta" lang="en">Side project, web app &middot; Nov 2026</p>
+                  <p class="pd__meta" lang="zh-Hant">個人專案・網頁 App &middot; 2026 年 11 月</p>
+                </header>
+                <div class="pd__rule"></div>
+                <div class="pd__body">
+                  <p><a class="cb-pill" href="https://guess-the-song-orcin.vercel.app/" target="_blank" rel="noopener"><span lang="en">Try it</span><span lang="zh-Hant">立即試玩</span>&nbsp;&#8599;</a></p>
+                  <p lang="en" style="margin-bottom:22px">You need Spotify Premium and your own free Spotify developer app, which takes about 3 minutes to set up. The setup screen walks you through it.</p>
+                  <p lang="zh-Hant" style="margin-bottom:22px">需要 Spotify Premium，以及自己建立的免費 Spotify 開發者 App，大約 3 分鐘就能設定好，設定頁會一步步帶你做。</p>
+                  <p lang="en">It started with a &ldquo;Jay Chou guess-the-song game&rdquo; I saw on Instagram Reels, so a few of my Kellogg classmates and I threw one of our own in Evanston. It was a lot of fun, but it also made me realize that the music quiz segments on TV variety shows run this smoothly for a reason. Beyond the editing, there has to be a carefully designed flow that takes the load off the host, so everyone can stay focused on the showdown XD.</p>
+                  <p lang="zh-Hant">最一開始是看到 Instagram Reels 上有人在玩「周杰倫猜歌遊戲」，我們幾個 Kellogg 同學就在 Evanston 也辦了一場。玩的當下雖然很有趣，但我也發現，電視綜藝節目裡的猜歌遊戲能如此順利進行，除了剪接之外，必然有一套完整設計的流程，才能降低主持人的 effort，讓大家更投入在對決當中 XD。</p>
+                  <p lang="en">The core problem I found: hosting is stressful. Between rounds the host has to dig up songs, look up lyrics and adjust the volume by hand, while everyone else waits in silence. A simple app with some visual support can fix most of that. In an era where everyone is vibe coding, doing beats talking.</p>
+                  <p lang="zh-Hant">最核心發現的問題是當主持人的人壓力很大：題與題之間要找題庫、找歌詞、手動調音量，大家還得屏氣凝神乾等。這些痛點其實有簡單的 App 以及視覺輔助都可以被大幅改善。在這個 vibe coding 盛行的時代，坐而言不如起而行。</p>
+                  <p lang="en">The interface takes its cue from the <span class="cb-mark">Presenter View</span> in PowerPoint, which led me to a two-screen web app: the host drives from a laptop, and the players guess from a big external screen. Players get the feel of a TV game show, and the host has a much easier time. Being a web app also leaves room for more ways to play, such as a fill-in-the-lyric round inspired by the Taiwanese TV show <em>百萬大歌星</em>, and even hints like revealing one character or giving a Zhuyin (phonetic) clue.</p>
+                  <p lang="zh-Hant">介面上主要受到 PowerPoint<span class="cb-mark">簡報者檢視畫面</span>的啟發，想到可以用雙螢幕 web app 的形式來做：主持人操控筆電，玩家看外接大螢幕猜題。這樣既能讓玩家擁有電視綜藝節目的臨場效果，也能讓 host 操作起來更輕鬆。因為是 web app，我還可以加入很多玩法，例如模仿台灣綜藝節目《百萬大歌星》猜歌詞，甚至加入一字提示、注音提示等功能。</p>
+                </div>
+
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="en">Mode 1: name the intro</p>
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="zh-Hant">玩法 1：聽前奏猜歌名</p>
+                <video class="pd__loop" src="images/projects/guess-the-song/loop-mode1.mp4" poster="images/projects/guess-the-song/loop-mode1.jpg" width="1280" height="720" muted loop playsinline autoplay preload="none" aria-label="Mode 1: a 3-2-1 countdown, three seconds of the intro, a player scores, the answer is revealed"></video>
+
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="en">Mode 2: random clip, then finish the line</p>
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="zh-Hant">玩法 2：隨機片段＋接下一句</p>
+                <video class="pd__loop" src="images/projects/guess-the-song/loop-mode2.mp4" poster="images/projects/guess-the-song/loop-mode2.jpg" width="1280" height="720" muted loop playsinline autoplay preload="none" aria-label="Mode 2: after the song is named, the next lyric line appears as blank boxes, one hint character opens, then all boxes flip"></video>
+
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="en">Mode 3: name it from one line</p>
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="zh-Hant">玩法 3：看歌詞猜歌名</p>
+                <video class="pd__loop" src="images/projects/guess-the-song/loop-mode3.mp4" poster="images/projects/guess-the-song/loop-mode3.jpg" width="1280" height="720" muted loop playsinline autoplay preload="none" aria-label="Mode 3: one line of lyrics on the TV, a second line as a hint, a player scores, the song is revealed"></video>
+
+                <div class="pd__body">
+                  <p lang="en">Another takeaway was practice wiring up an existing service&rsquo;s API. To make sure the game only ever plays licensed music, I had each host create their own Spotify app and get a Client ID, so the web app connects straight to the host&rsquo;s own Spotify. Every game pulls its song pool fully legally, and if you don&rsquo;t want to stick to one artist, you can just use a Spotify playlist you already have. The host picks the number of rounds in seconds, and scoring, volume, and when the music starts are all easy to control.</p>
+                  <p lang="zh-Hant">另一個收穫是練習了串接既有服務的 API。為了讓遊戲播放的都是正版音樂，我設計成主持人使用自己的 Spotify App 取得 Client ID，讓 web app 直接連上主持人的 Spotify。這樣一來，每次遊戲都能完全合法合規地取得題庫；如果不想只猜單一歌手，也能直接使用 Spotify 現有的 playlist 功能。主持人可以快速選擇題數，不論是評分、調音量，還是隨機控制音樂播放的時間點，都非常方便。</p>
+                </div>
+
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="en">Setup: connect Spotify, load songs, start</p>
+                <p class="pd__label" style="font-size:14px;letter-spacing:.06em;margin-top:22px" lang="zh-Hant">設定：連接 Spotify、載入題庫、開始</p>
+                <video class="pd__loop" src="images/projects/guess-the-song/loop-setup.mp4" poster="images/projects/guess-the-song/loop-setup.jpg" width="1280" height="720" muted loop playsinline autoplay preload="none" aria-label="Setup flow: pasting a Client ID, signing in to Spotify, loading songs, naming players and starting the game"></video>
+
+                <div class="pd__body">
+                  <p lang="en">Two big lessons for me:</p>
+                  <p lang="zh-Hant">這個專案帶給我兩個很大的學習：</p>
+                  <ul lang="en">
+                    <li><p><strong>My fastest path from pain point to launch.</strong> About 12 hours, 8 of them asleep. The party ended at 10 pm; at home I dictated the idea into my notes and handed it to Claude Code before bed. By morning the first version was built and tested, and after three or four rounds of tweaks it was live on Vercel by 11 am.</p></li>
+                    <li><p><strong>Structured thinking from RDB.</strong> I broke the product down along the host&rsquo;s user journey: pain points at setup, features and shortcuts during the game, a 3-2-1 countdown that keeps the room in sync, and a top-three results screen with flexible scoring.</p></li>
+                  </ul>
+                  <ul lang="zh-Hant">
+                    <li><p><strong>從痛點到上線最快的一次。</strong>前後約 12 小時，其中 8 小時在睡覺。晚上 10 點聚會結束，回家用語音把想法記下，睡前交給 Claude Code 建構；醒來第一版已完成並測試，微調三、四輪後，隔天早上 11 點就部署到 Vercel 上線。</p></li>
+                    <li><p><strong>RDB 訓練帶來的架構化思考。</strong>我沿著主持人的 user journey 拆解每個環節：設定時的痛點、遊戲中需要的功能與快捷鍵、讓全場跟上節奏的 3-2-1 倒數，以及結束時的前三名結算與彈性計分。</p></li>
+                  </ul>
+                </div>
+                <p class="pd__caption" lang="en">Demo videos use generated songs, lyrics and covers</p>
+                <p class="pd__caption" lang="zh-Hant">示範影片使用自動生成的歌曲、歌詞與封面</p>
+              </div>
+            </article>
 
             <article class="project" id="p-paper-bridge">
               <button class="project__open" type="button">
@@ -484,7 +556,7 @@
     'tag.thinking'   : '思考中',
     'tag.shipping'   : '發布中',
     'tag.life'       : '生活',
-    'projects.count' : '3 個項目',
+    'projects.count' : '4 個項目',
     'cue.open'       : '展開 ↗',
     'pd.youtube'     : '到 YouTube 觀看 ↗',
     'pd.play.session': '播放課程錄影',
