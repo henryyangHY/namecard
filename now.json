@@ -1,6 +1,24 @@
 {
-  "updated": "2026-11-30",
+  "updated": "2026-12-01",
   "entries": [
+    {
+      "date": "2026-12-01",
+      "tag": "life",
+      "text": "Visited Meta, Google, Notion, Sierra, C3 AI, and Adobe on Kellogg's SF Tech Trek.",
+      "text_zh": "參加 Kellogg SF Tech Trek，走訪了 Meta、Google、Notion、Sierra、C3 AI 和 Adobe。"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "learning",
+      "text": "Learning research-design-build by doing it, designing a calmer hotel stay for a global brand.",
+      "text_zh": "和組員替國際飯店品牌重新設計入住體驗，在實作裡學會 Research-Design-Build。"
+    },
+    {
+      "date": "2026-12-01",
+      "tag": "life",
+      "text": "Experiencing my first college fencing tournament for Northwestern, reaching the sabre top 8.",
+      "text_zh": "代表西北大學參加友誼對抗賽，初戰佩劍止步八強。"
+    },
     {
       "date": "2026-11-30",
       "tag": "shipping",
@@ -24,24 +42,9 @@
       "text": "Teaching 30+ Kellogg MBAs to process information with Zettelkasten, Markdown, and AI."
     },
     {
-      "date": "2026-07-20",
-      "tag": "learning",
-      "text": "Deep in Kellogg's MMM summer quarter: accounting, corporate finance, and IP strategy in Design innovation"
-    },
-    {
       "date": "2026-05-23",
       "tag": "building",
       "text": "Built ClaudeGamepad — a macOS menu bar app to vibe code with a game controller."
-    },
-    {
-      "date": "2026-05-10",
-      "tag": "thinking",
-      "text": "Sharpening the narrative for my transition from Microsoft to Kellogg MMM '28."
-    },
-    {
-      "date": "2026-04-22",
-      "tag": "life",
-      "text": "Training for HYROX Mixed Relay — pushing the sled is humbling."
     }
   ]
 }
